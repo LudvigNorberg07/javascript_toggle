@@ -7,7 +7,7 @@ body{
     height:100vh;
     display:grid;
     place-content:center;
-    background: ;
+    background: #9bff05;
 }
 div{
     height:100px;
