@@ -15,12 +15,6 @@ div{
     display:grid;
     place-content:center;
 }
-#btn{
-    background: #6e2dd8;
-}
-#btn2electricboogalo{
-    background: #f90404;
-}
 .no_displ{
     display:none;
 }
